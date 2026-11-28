@@ -1,9 +1,10 @@
 ---
-title: "WW_project_v2"
-output: html_document
+title: "Wastewater Project"
+author: Stephanie Sanchez
 date: "2026-11-01"
+output: html_document
 ---
-```{r, echo = FALSE}
+```{r, include=FALSE}
 #libs and global settings 
 
 library(knitr)
@@ -67,19 +68,23 @@ path_to_data <- here::here("data/clean_data.rds")
  **Site_WVAL**: The calculated site wastewater viral activity level (WVAL) for the CDC/MMWR reporting week
 
 
+
+
+
 ## Analysis Table
 The table below summarizes the distribution of weekly site level viral activity categories grouped by pathogens (pathogen_target) across 2026. 
-```{r}
 
 
-summary_tbl<- readRDS(
-  file=here::here("final/data/summary_tbl.rds")
+
+```{r, echo=FALSE, warning=FALSE, message=FALSE}
+summary_tbl <- readRDS(
+  file = here::here("final/data/summary_tbl.rds")
 )
 
 summary_tbl
+```
 
-
-
+```
 
 
 
@@ -94,8 +99,8 @@ summary_tbl
 To observing pathogen trajectories over 2026, I aggregated the mean weekly site viral activity metric (site_WVAL). 
 ```{r}
 
-#| fig.align = "center",
-#| out.width = "100px"
+#| fig.align: "center",
+#| out.width: "100px"
 knitr::include_graphics(
   here::here("final/data/graph.png"),
 
