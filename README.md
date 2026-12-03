@@ -23,6 +23,7 @@ graph.png
 - **`final/WW_project_v2.Rmd`**: The primary R Markdown report 
 - **`final/WW_project_v2.html`**: HTML version of markdown report 
 - **`Makefile`**: Automation script to execute the data pipeline and render the report.
+- **`dockerfile`**: Builds data pipeline from container and renders the report.
 
 ---
 
@@ -30,4 +31,21 @@ graph.png
 
 You can compile the entire project from the command line using GNU Make:
 ```
-make
+-make
+
+```
+---
+
+## Docker Image
+- public Docker image is hosted on DockerHub: [ssanc37/final-project](https://hub.docker.com/r/ssanc37/final-project)
+
+
+## Generating the Report via Docker
+
+-**Mac / Linux:**
+  ```bash
+  make report_mac
+```
+- **Windows:**
+  ```bash```
+make report_win
