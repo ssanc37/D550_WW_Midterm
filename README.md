@@ -31,7 +31,7 @@ graph.png
 
 You can compile the entire project from the command line using GNU Make:
 ```
--make
+make
 
 ```
 ---
@@ -42,10 +42,11 @@ You can compile the entire project from the command line using GNU Make:
 
 ## Generating the Report via Docker
 
--**Mac / Linux:**
+ **Mac / Linux:**
   ```bash
   make report_mac
 ```
-- **Windows:**
-  ```bash```
+**Windows:**
+  ```bash
 make report_win
+```
